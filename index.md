@@ -7,7 +7,6 @@ published: true
 meta: {}
 ---
 
-{% include instapipe.html %}
 <script type="text/javascript">
   let url = "https://backend.howisfelix.today/api.json"
 
@@ -331,8 +330,8 @@ meta: {}
 <div id="mapsContainer">
   <img id="currentLocationMap">
 </div>
-<div id="story-available" class="story-not-available">
-  <img id="storyProfilePicture" src="assets/FelixKrauseCropped.jpg" onclick="showStories()" />
+<div id="profile-picture-container">
+  <img id="storyProfilePicture" src="assets/FelixKrauseCropped.jpg" />
 </div>
 
 <div id="realTimeDataDiv" class="hidden-due-to-project-paused">
@@ -2084,12 +2083,12 @@ I selected <span class="highlighted">48</span> graphs to show publicly on this p
     <div class="graphs-entry" id="graphs-entry-instagram-stories">
       <h3>Number of Instagram Stories per Day</h3>
       <p class="graph-description">
-        Since I've built <a href='https://instapipe.net'>instapipe.net</a>, I have all my Instagram Stories available in my own database. The blue 'Monthly' area shows the monthly average of IG stories posted, while the green shows the 'Quarterly' average and purple the 'Yearly' average.
+        Since I've built <a href='https://github.com/KrauseFx/instapipe'>Instapipe</a>, I have all my Instagram Stories available in my own database. The blue 'Monthly' area shows the monthly average of IG stories posted, while the green shows the 'Quarterly' average and purple the 'Yearly' average.
       </p>
 
       <ul>
         
-          <li>April 2019 I built <a href='https://instapipe.net'>instapipe</a> while traveling in Hong Kong and South Korea</li>
+          <li>April 2019 I built <a href='https://github.com/KrauseFx/instapipe'>instapipe</a> while traveling in Hong Kong and South Korea</li>
         
           <li>November 2019 I had a deadline at work, as well as being sick for a few days</li>
         
@@ -2183,7 +2182,7 @@ I selected <span class="highlighted">48</span> graphs to show publicly on this p
         
           <li>January 2019 I decided to leave Google, as fastlane.ci wasn't going anywhere</li>
         
-          <li>Early 2019 I worked on <a href='https://instapipe.net' target='_blank'>instapipe.net</a> and this very project via <a href='https://github.com/KrauseFx/FxLifeSheet' target='_blank'>FxLifeSheet</a></li>
+          <li>Early 2019 I worked on <a href='https://github.com/KrauseFx/instapipe' target='_blank'>Instapipe</a> and this very project via <a href='https://github.com/KrauseFx/FxLifeSheet' target='_blank'>FxLifeSheet</a></li>
         
           <li>Second half of 2019, until Summer 2021 I worked at Root on commercial software, which doesn't show up on those graphs</li>
         
@@ -2666,10 +2665,9 @@ I'm very happy I've built this project in the first place, as it gave me a much 
     width: 128px;
     height: 128px;
     border-radius: 70px;
-    cursor: pointer;
     border: 4px solid #fff;
   }
-  #story-available {
+  #profile-picture-container {
     margin-left: auto;
     margin-right: auto;
     left: 0;
