@@ -567,9 +567,9 @@
   title: "Number of Instagram Stories per Day"
   updated: "2022-06-01"
   years: 3
-  description: "Since I've built <a href='https://instapipe.net'>instapipe.net</a>, I have all my Instagram Stories available in my own database. The blue 'Monthly' area shows the monthly average of IG stories posted, while the green shows the 'Quarterly' average and purple the 'Yearly' average."
+  description: "Since I've built <a href='https://github.com/KrauseFx/instapipe'>Instapipe</a>, I have all my Instagram Stories available in my own database. The blue 'Monthly' area shows the monthly average of IG stories posted, while the green shows the 'Quarterly' average and purple the 'Yearly' average."
   takeaways:
-  - "April 2019 I built <a href='https://instapipe.net'>instapipe</a> while traveling in Hong Kong and South Korea"
+  - "April 2019 I built <a href='https://github.com/KrauseFx/instapipe'>instapipe</a> while traveling in Hong Kong and South Korea"
   - "November 2019 I had a deadline at work, as well as being sick for a few days"
   - "March 2020, the start of COVID, shows a clear downwards trend the following months until June when Austria opened up again"
   - "September 2021 I was on a roadtrip through Iceland, posting many pictures & videos"
@@ -605,7 +605,7 @@
   - I started [fastlane](https://fastlane.tools) September 2014, and worked on it until early 2018
   - Early 2018 I started working on [fastlane.ci](https://github.com/fastlane/ci) which slowly got shut down over time by Google
   - January 2019 I decided to leave Google, as fastlane.ci wasn't going anywhere
-  - Early 2019 I worked on [instapipe.net](https://instapipe.net) and this very project via [FxLifeSheet](https://github.com/KrauseFx/FxLifeSheet)
+  - Early 2019 I worked on [Instapipe](https://github.com/KrauseFx/instapipe) and this very project via [FxLifeSheet](https://github.com/KrauseFx/FxLifeSheet)
   - Second half of 2019, until Summer 2021 I worked at Root on commercial software, which doesn't show up on those graphs
   - End of 2021 I resumed work on FxLifeSheet to build this very page
   instructions: "Manually screenshot those years"

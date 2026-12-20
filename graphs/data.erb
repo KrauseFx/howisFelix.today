@@ -7,7 +7,6 @@ published: true
 meta: {}
 ---
 
-{% include instapipe.html %}
 <script type="text/javascript">
   let url = "https://backend.howisfelix.today/api.json"
 
@@ -331,8 +330,8 @@ meta: {}
 <div id="mapsContainer">
   <img id="currentLocationMap">
 </div>
-<div id="story-available" class="story-not-available">
-  <img id="storyProfilePicture" src="assets/FelixKrauseCropped.jpg" onclick="showStories()" />
+<div id="profile-picture-container">
+  <img id="storyProfilePicture" src="assets/FelixKrauseCropped.jpg" />
 </div>
 
 <div id="realTimeDataDiv" class="hidden-due-to-project-paused">
@@ -952,10 +951,9 @@ I'm very happy I've built this project in the first place, as it gave me a much 
     width: 128px;
     height: 128px;
     border-radius: 70px;
-    cursor: pointer;
     border: 4px solid #fff;
   }
-  #story-available {
+  #profile-picture-container {
     margin-left: auto;
     margin-right: auto;
     left: 0;
